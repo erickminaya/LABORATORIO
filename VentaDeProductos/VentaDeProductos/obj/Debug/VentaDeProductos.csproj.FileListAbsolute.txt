@@ -1,0 +1,10 @@
+G:\LABORATORIO\VentaDeProductos\VentaDeProductos\bin\Debug\VentaDeProductos.exe.config
+G:\LABORATORIO\VentaDeProductos\VentaDeProductos\bin\Debug\VentaDeProductos.exe
+G:\LABORATORIO\VentaDeProductos\VentaDeProductos\bin\Debug\VentaDeProductos.pdb
+G:\LABORATORIO\VentaDeProductos\VentaDeProductos\obj\Debug\VentaDeProductos.csproj.AssemblyReference.cache
+G:\LABORATORIO\VentaDeProductos\VentaDeProductos\obj\Debug\VentaDeProductos.Form1.resources
+G:\LABORATORIO\VentaDeProductos\VentaDeProductos\obj\Debug\VentaDeProductos.Properties.Resources.resources
+G:\LABORATORIO\VentaDeProductos\VentaDeProductos\obj\Debug\VentaDeProductos.csproj.GenerateResource.cache
+G:\LABORATORIO\VentaDeProductos\VentaDeProductos\obj\Debug\VentaDeProductos.csproj.CoreCompileInputs.cache
+G:\LABORATORIO\VentaDeProductos\VentaDeProductos\obj\Debug\VentaDeProductos.exe
+G:\LABORATORIO\VentaDeProductos\VentaDeProductos\obj\Debug\VentaDeProductos.pdb
